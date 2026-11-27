@@ -1,4 +1,5 @@
 # Distributed-Edge-Smart-Building-Automation
+This is a cloud-free, offline voice-controlled switch using two ESP32s. Node 1 is an ESP32-S3 with an INMP441 I2S microphone running Espressif’s local AI speech models—it listens for the wake word 'Hi ESP' followed by 'Turn On Light' or 'Turn Off Light' without needing Wi-Fi or the internet. Once recognized, it sends a wireless command over ESP-NOW to Node 2 to switch the LED.
 # Offline ESP32 Voice-Controlled Light (ESP-SR + ESP-NOW)
 
 An offline, cloud-free voice-controlled switch using an **ESP32-S3** and **INMP441 I2S microphone** to wirelessly toggle an LED/relay on a second ESP32 via **ESP-NOW**.
